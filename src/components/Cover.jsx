@@ -52,7 +52,7 @@ export default function Cover() {
                 {events.map(ev => (
                   <a key={ev.id} href={calendarLink(ev)} target="_blank" rel="noopener noreferrer"><b>{ev.title}</b><span>{ev.short}</span></a>
                 ))}
-                <a className="seeall" href="#/" onClick={scrollToId('events')}>See all celebrations ↓</a>
+                <a className="seeall" href="#/" onClick={scrollToId('events')}>See all Receptions ↓</a>
               </div>
               <div className="place">{place}</div>
             </div>

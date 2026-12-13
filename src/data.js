@@ -4,7 +4,7 @@ export const couple = { first: 'Yashvi', second: 'Megh' }
 
 const map = (q) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q)
 
-// Every place used by the celebrations. Edit names, addresses and map searches here.
+// Every place used by the Receptions. Edit names, addresses and map searches here.
 export const venues = {
   shubham: { name: 'Shubham Party Plot', address: 'Shubham Party Plot, Deesa', mapUrl: map('Shubham Party Plot Deesa') },
   godholi: { name: 'Godholi Park', address: 'Godholi Park, Near Jalaram Mandir, Highway Road, Deesa', mapUrl: 'https://maps.app.goo.gl/m9Q5EnMe4WzeA95D9' },
@@ -34,7 +34,7 @@ export const events = [
     blurb: 'The sacred joining of hands, as two families become one.',
     when: '29th, 11:00 pm', short: '29 Jan, 11:00 pm', venue: venues.navrang,
     start: '20270129T230000', end: '20270130T010000' },
-  { id: 'celebration', day: '31st', month: 'Jan 2027', title: 'Celebration',
+  { id: 'Reception', day: '31st', month: 'Jan 2027', title: 'Reception',
     blurb: 'Join us as we celebrate together.',
     when: '31st, 6:30 pm', short: '31 Jan, 6:30 pm', venue: venues.shubham,
     start: '20270131T183000', end: '20270131T213000' },
@@ -46,7 +46,7 @@ export function calendarLink(ev) {
     text: `${couple.first} & ${couple.second}'s ${ev.title}`,
     dates: `${ev.start}/${ev.end}`,
     location: ev.venue.address,
-    details: `${ev.title} celebration of ${couple.first} and ${couple.second}`,
+    details: `${ev.title} Reception of ${couple.first} and ${couple.second}`,
   }
   q.ctz = 'Asia/Kolkata'
   return 'https://calendar.google.com/calendar/render?' +
