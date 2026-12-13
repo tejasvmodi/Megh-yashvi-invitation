@@ -8,7 +8,7 @@ export default function Events() {
       <Art style={{ top: -6, left: -10, width: '105%' }} />
       <div style={{ height: 70 }} />
       <div className="eyebrow">You are invited</div>
-      <h2>The<br />Receptions</h2>
+      <h2>The<br />Celebrations</h2>
       <p className="sub">Swipe to see every function.</p>
       <Carousel label="Events">
         {events.map(ev => (
