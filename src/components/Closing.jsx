@@ -12,7 +12,7 @@ export default function Closing() {
       <div className="and" style={{ margin: '10px 0' }}>AND</div>
       <div className="big">{couple.second}</div>
       <div className="rule" />
-      <h4>The Receptions</h4>
+      <h4>The celebration of love</h4>
       <p className="sub" style={{ maxWidth: 'none' }}>{dateLineLong}, {place}</p>
       <a className="btn" href="#/" onClick={scrollToId('cover')}>Back to the invitation</a>
       <p className="sub" style={{ marginTop: 22, fontSize: 13 }}>Made with love for {couple.first} &amp; {couple.second}</p>
