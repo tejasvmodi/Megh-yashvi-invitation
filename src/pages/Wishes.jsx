@@ -89,7 +89,7 @@ export default function Wishes() {
         <div className="row">
           <Link className="btn" to="/">Back to the invitation</Link>
           {wishes && wishes.length > 0 && (
-            <button className="btn" type="button" onClick={() => downloadCsv(wishes)}>Download CSV</button>
+            /*<button className="btn" type="button" onClick={() => downloadCsv(wishes)}>Download CSV</button>*/
           )}
         </div>
       </section>
