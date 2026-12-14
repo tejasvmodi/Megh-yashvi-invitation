@@ -33,7 +33,7 @@ export default function Cover() {
         <div className="rod" />
         <div className="sheet">
           <svg className="mono" viewBox="0 0 100 100" role="img" aria-label="Y and M monogram">
-            <text x="50" y="62" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontSize="46" fontWeight="500" fill="#3d4a22">Y·M</text>
+            <text x="50" y="62" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontSize="46" fontWeight="500" fill="#3d4a22">M·Y</text>
             <path d="M18 78h64" stroke="#a33b4d" strokeWidth="2" strokeLinecap="round" />
             <circle cx="50" cy="86" r="3" fill="#a33b4d" />
           </svg>
