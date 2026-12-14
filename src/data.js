@@ -54,6 +54,6 @@ export function calendarLink(ev) {
 }
 
 export const blessings = [
-  { text: 'Come with your family, bring your family and make our special day even more memorable', by: 'Tamara aashirwad ane prem ni raah joshu!' },
+  { text: 'Come with your family, bring your family and make our special day even more memorable', by: 'Tamara aashirwad ane prem ni raah joishu!' },
   { text: 'Your love and blessings mean so much to us. Leave your wishes below!', by: `${couple.first} & ${couple.second}` },
 ]
